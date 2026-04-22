@@ -1,0 +1,20 @@
+Hi, Marius, your payment at the merchant: "Linella MDL 344" in a value of 405MDL was accepted.
+Hi, Ana, your payment at the merchant: "Kaufland" in a value of 120.50 lei was accepted.
+Bună, Ion, plata ta la "Nr1" în sumă de 50.00 MDL a fost acceptată. Felicitări, ai primit feedback.
+Bună, Elena, plata ta la "Statiunea PECO" în sumă de 800 MDL a fost acceptată. Felicitări, ai primit feedback.
+Здравствуйте, Иван, ваш платеж в «Максимум» на сумму 1500 руб. успешно завершен.
+Здравствуйте, Мария, ваш платеж в «Global Store» на сумму 250 MDL успешно завершен.
+Уважаемый Дмитрий, перевод 500 MDL на карту **** 5678 выполнен 22.04.2026 в 14:30.
+Уважаемая Светлана, перевод 1,200 MDL на карту **** 1122 выполнен 23 апреля 2026 в 09:15.
+Dear John, your subscription for "Netflix" for $12.99 was renewed.
+Dear Sarah, your subscription for "Spotify" for €9.99 was renewed.
+Hi Alex, your transfer of 200 EUR to IBAN MD24TREAS000012345678901 is pending.
+Salut, confirmăm transferul de 150 USD către contul MD12BANK999988887777666.
+Felicitări! Ai primit un cashback de 5% pentru cumpărătura din 15 noiembrie la "Orange".
+Поздравляем! Вы получили кэшбэк 3 процента за покупку 10 мая в магазине «Jysk».
+Tranzacția ID TXN987654321ABC a fost refuzată la terminalul din Str. Pușkin.
+Tranzacția ID REF123456789XYZ a fost refuzată la terminalul din Str. Vlaicu Pârcălab.
+Sună la +373 60 123 456 pentru detalii sau intră pe https://bank.md/help pentru asistență.
+Sună la 068111222 pentru detalii sau intră pe www.mybank.com pentru asistență.
+Stimate Client, rata de 15.5 % pentru creditul tău expiră în noiembrie.
+Stimată Doamnă, rata de 12,4% pentru creditul tău expiră în decembrie.
